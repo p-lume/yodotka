@@ -261,25 +261,7 @@ document.addEventListener("DOMContentLoaded", () => {
                    
    
          
-              
-
-       
-    
-        "Samedi 28 novembre à 17h",
-
-        "Dimanche 29 novembre à 10h",
-        "Dimanche 29 novembre à 14h",
-        "Dimanche 29 novembre à 17h",
-
-       
-         "Lundi 30 novembre à 10h",
-        "Lundi 30 novembre à 14h",
-        "Lundi 30 novembre à 17h",
-
-
-        "Mardi 01 décembre à 10h",
-        "Mardi 01 décembre à 14h",
-        
+                    
 
                
        
@@ -292,11 +274,8 @@ document.addEventListener("DOMContentLoaded", () => {
         "Lundi 07 décembre à 10h",
         "Lundi 07 décembre à 14h",
         "Lundi 07 décembre à 17h",
-
-        "Mardi 08 décembre à 10h",
-        "Mardi 08 décembre à 14h",
-        "Mardi 08 décembre à 17h",
-
+        "Lundi 07 décembre à 19h",
+      
        
         "Samedi 12 décembre à 10h",
         "Samedi 12 décembre à 14h",
@@ -310,11 +289,23 @@ document.addEventListener("DOMContentLoaded", () => {
         "Lundi 14 décembre à 12h",
         "Lundi 14 décembre à 14h",
         "Lundi 14 décembre à 17h",
+        "Lundi 14 décembre à 19h",
 
        
         "Mardi 15 décembre à 10h",
         "Mardi 15 décembre à 14h",
         "Mardi 15 décembre à 17h",
+        "Mardi 15 décembre à 19h",
+
+
+       
+        "Samedi 19 décembre à 10h",
+        "Samedi 19 décembre à 14h",
+        "Samedi 19 décembre à 17h",
+
+        "Dimanche 20 décembre à 10h",
+        "Dimanche 20 décembre à 14h",
+        "Dimanche 20 décembre à 17h",
        
 
     ];
