@@ -671,3 +671,30 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
 });
+// POP-UP BONS CADEAUX
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const popup = document.getElementById("giftPopup");
+    const closeButton = document.getElementById("closeGiftPopup");
+
+    if (!popup || !closeButton) return;
+
+    // Affichage après une petite seconde
+    setTimeout(function () {
+        popup.style.display = "flex";
+    }, 1000);
+
+    // Fermeture avec la croix
+    closeButton.addEventListener("click", function () {
+        popup.style.display = "none";
+    });
+
+    // Fermeture en cliquant à l'extérieur
+    popup.addEventListener("click", function (event) {
+        if (event.target === popup) {
+            popup.style.display = "none";
+        }
+    });
+
+});
