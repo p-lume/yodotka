@@ -1,15 +1,11 @@
 
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Bon cadeau | YODOTKA</title>
-
     <link rel="stylesheet" href="style.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
@@ -21,17 +17,15 @@
             padding: 55px 20px;
             min-height: 80vh;
         }
-
         .order-container {
             max-width: 760px;
             margin: auto;
             padding: 45px;
-            background: white;
+            background: #fff;
             border: 1px solid rgba(212,168,106,.5);
             border-radius: 18px;
             box-shadow: 0 10px 40px rgba(0,0,0,.07);
         }
-
         .gift-brand {
             text-align: center;
             color: #d97a4f;
@@ -39,7 +33,6 @@
             font-size: 1rem;
             margin-bottom: 12px;
         }
-
         .order-container h1 {
             font-family: 'Playfair Display', serif;
             font-size: 2.5rem;
@@ -48,7 +41,6 @@
             color: #d97a4f;
             margin: 0 0 15px;
         }
-
         .gift-intro {
             text-align: center;
             line-height: 1.8;
@@ -56,14 +48,12 @@
             margin: 0 auto 35px;
             font-size: .95rem;
         }
-
         .gold-line {
             width: 65px;
             height: 2px;
             background: #d4a86a;
             margin: 22px auto 30px;
         }
-
         .order-container h2 {
             font-family: 'Playfair Display', serif;
             color: #d97a4f;
@@ -71,7 +61,6 @@
             font-size: 1.45rem;
             margin: 32px 0 18px;
         }
-
         .service-option {
             display: flex;
             align-items: center;
@@ -83,46 +72,38 @@
             cursor: pointer;
             transition: .2s ease;
         }
-
         .service-option:hover {
             border-color: #d4a86a;
             background: #fcfaf7;
         }
-
         .service-option:has(input:checked) {
             border-color: #d97a4f;
             background: #fbf5ef;
         }
-
         .service-option input {
             accent-color: #d97a4f;
             width: 17px;
             height: 17px;
             flex-shrink: 0;
         }
-
         .service-name {
             flex: 1;
             font-size: .95rem;
         }
-
         .service-price {
             font-weight: 500;
             color: #d97a4f;
             white-space: nowrap;
         }
-
         .gift-field {
             margin-bottom: 18px;
         }
-
         .gift-field label {
             display: block;
             margin-bottom: 8px;
             font-size: .88rem;
             font-weight: 500;
         }
-
         .gift-field input,
         .gift-field textarea {
             width: 100%;
@@ -135,18 +116,15 @@
             font-size: .92rem;
             box-sizing: border-box;
         }
-
         .gift-field input:focus,
         .gift-field textarea:focus {
             outline: none;
             border-color: #d4a86a;
         }
-
         .gift-field textarea {
             min-height: 95px;
             resize: vertical;
         }
-
         .amount-box {
             display: none;
             margin: 15px 0 20px;
@@ -154,11 +132,9 @@
             background: #fbf7f1;
             border-radius: 10px;
         }
-
         .amount-box.visible {
             display: block;
         }
-
         .payment-option {
             display: flex;
             align-items: flex-start;
@@ -169,23 +145,19 @@
             margin-bottom: 12px;
             cursor: pointer;
         }
-
         .payment-option input {
             margin-top: 4px;
             accent-color: #d97a4f;
         }
-
         .payment-option strong {
             display: block;
             margin-bottom: 5px;
             font-weight: 500;
         }
-
         .payment-option small {
             line-height: 1.6;
             color: #76675d;
         }
-
         .gift-notice {
             margin-top: 20px;
             padding: 17px;
@@ -194,7 +166,6 @@
             font-size: .88rem;
             line-height: 1.7;
         }
-
         .submit-button {
             width: 100%;
             margin-top: 25px;
@@ -202,18 +173,16 @@
             border: none;
             border-radius: 8px;
             background: #d97a4f;
-            color: white;
+            color: #fff;
             font: inherit;
             font-weight: 500;
             font-size: .95rem;
             cursor: pointer;
             transition: .3s ease;
         }
-
         .submit-button:hover {
             background: #b9633e;
         }
-
         .back-link {
             display: block;
             margin-top: 25px;
@@ -222,30 +191,31 @@
             text-decoration: none;
             font-size: .85rem;
         }
-
         .back-link:hover {
             color: #d97a4f;
         }
-
         .required-note {
             font-size: .8rem;
             color: #8b7b70;
             margin-top: 15px;
         }
-
+        .honeypot {
+            position: absolute !important;
+            left: -5000px !important;
+            width: 1px !important;
+            height: 1px !important;
+            overflow: hidden !important;
+        }
         @media (max-width: 600px) {
             .gift-page {
                 padding: 25px 10px;
             }
-
             .order-container {
                 padding: 28px 20px;
             }
-
             .order-container h1 {
                 font-size: 2rem;
             }
-
             .service-option {
                 flex-wrap: wrap;
             }
@@ -257,7 +227,6 @@
 
 <!-- NAVIGATION -->
 <nav class="navbar">
-
     <div class="logo">YODOT<span>KA</span></div>
 
     <ul class="nav-links">
@@ -283,11 +252,9 @@
         <a href="aboutme.html">À propos</a>
         <a href="articles.html">Articles</a>
     </div>
-
 </nav>
 
 <main class="gift-page">
-
     <div class="order-container">
 
         <div class="gift-brand">YODOTKA</div>
@@ -302,31 +269,33 @@
             pour nous transmettre votre demande.
         </p>
 
-        <!-- FORMULAIRE D'ENVOI DES DEMANDES -->
-        <form action="https://formsubmit.co/marikaawuhan@yahoo.fr"
-              method="POST">
+        <!-- FORMULAIRE D'ENVOI -->
+        <form action="https://formsubmit.co/Bokprue@gmail.com"
+              method="POST"
+              accept-charset="UTF-8">
 
-            <!-- Objet du mail reçu -->
+            <!-- Configuration FormSubmit -->
             <input type="hidden" name="_subject"
                    value="Nouvelle commande de bon cadeau YODOTKA">
 
-            <!-- Désactivation du CAPTCHA -->
-            <input type="hidden" name="_captcha" value="false">
-
-            <!-- Présentation du mail sous forme de tableau -->
             <input type="hidden" name="_template" value="table">
 
-            <!-- Adresse utilisée pour répondre au client -->
-            <input type="hidden" name="_replyto" id="replyTo">
+            <input type="hidden" name="_captcha" value="true">
 
-            <!-- Champ anti-spam invisible -->
-            <input type="text" name="_honey"
-                   style="display:none">
+            <input type="hidden" name="_autoresponse"
+                   value="Bonjour, nous avons bien reçu votre demande de bon cadeau YODOTKA. Merci pour votre confiance ! Nous reviendrons vers vous rapidement pour confirmer votre commande et les modalités de règlement. À bientôt, l'équipe YODOTKA.">
+
+            <!-- Protection anti-robots -->
+            <div class="honeypot" aria-hidden="true">
+                <label for="website">Ne pas remplir ce champ</label>
+                <input type="text" id="website" name="_honey"
+                       tabindex="-1" autocomplete="off">
+            </div>
 
             <h2>1. Choisissez votre bon cadeau</h2>
 
             <label class="service-option">
-                <input type="radio" name="Bon cadeau"
+                <input type="radio" name="bon_cadeau"
                        value="Montant libre" required>
                 <span class="service-name">Montant libre</span>
                 <span class="service-price">À définir</span>
@@ -336,35 +305,34 @@
                 <div class="gift-field">
                     <label for="amount">Montant souhaité (€)</label>
                     <input type="number" id="amount"
-                           name="Montant souhaité"
-                           min="1" step="1"
-                           placeholder="Ex. : 60">
+                           name="montant" min="1" max="10000"
+                           step="1" placeholder="Ex. : 60">
                 </div>
             </div>
 
             <label class="service-option">
-                <input type="radio" name="Bon cadeau"
+                <input type="radio" name="bon_cadeau"
                        value="Kobido 30 minutes - 50 €">
                 <span class="service-name">Kobido · 30 minutes</span>
                 <span class="service-price">50 €</span>
             </label>
 
             <label class="service-option">
-                <input type="radio" name="Bon cadeau"
+                <input type="radio" name="bon_cadeau"
                        value="Kobido 60 minutes - 70 €">
                 <span class="service-name">Kobido · 60 minutes</span>
                 <span class="service-price">70 €</span>
             </label>
 
             <label class="service-option">
-                <input type="radio" name="Bon cadeau"
+                <input type="radio" name="bon_cadeau"
                        value="Shiatsu 75 minutes - 80 €">
                 <span class="service-name">Shiatsu · 75 minutes</span>
                 <span class="service-price">80 €</span>
             </label>
 
             <label class="service-option">
-                <input type="radio" name="Bon cadeau"
+                <input type="radio" name="bon_cadeau"
                        value="Cours de yoga privé - 50 €">
                 <span class="service-name">Cours de yoga privé</span>
                 <span class="service-price">50 €</span>
@@ -374,20 +342,20 @@
 
             <div class="gift-field">
                 <label for="name">Votre nom et prénom *</label>
-                <input type="text" id="name"
-                       name="Nom du client" required>
+                <input type="text" id="name" name="nom"
+                       maxlength="120" autocomplete="name" required>
             </div>
 
             <div class="gift-field">
                 <label for="email">Votre adresse e-mail *</label>
-                <input type="email" id="email"
-                       name="email" required>
+                <input type="email" id="email" name="email"
+                       maxlength="254" autocomplete="email" required>
             </div>
 
             <div class="gift-field">
                 <label for="phone">Votre téléphone</label>
-                <input type="tel" id="phone"
-                       name="Téléphone">
+                <input type="tel" id="phone" name="telephone"
+                       maxlength="40" autocomplete="tel">
             </div>
 
             <h2>3. Pour qui est le bon cadeau ?</h2>
@@ -395,23 +363,21 @@
             <div class="gift-field">
                 <label for="recipient">Nom du bénéficiaire</label>
                 <input type="text" id="recipient"
-                       name="Nom du bénéficiaire"
-                       placeholder="Personne à qui vous offrez le bon">
+                       name="beneficiaire" maxlength="120"
+                       placeholder="Personne à qui vous offrez le bon cadeau">
             </div>
 
             <div class="gift-field">
-                <label for="message">
-                    Un message personnalisé (facultatif)
-                </label>
-                <textarea id="message"
-                          name="Message personnalisé"
+                <label for="message">Un message personnalisé (facultatif)</label>
+                <textarea id="message" name="message"
+                          maxlength="1500"
                           placeholder="Quelques mots à inscrire sur le bon cadeau..."></textarea>
             </div>
 
             <h2>4. Comment souhaitez-vous régler ?</h2>
 
             <label class="payment-option">
-                <input type="radio" name="Mode de paiement"
+                <input type="radio" name="paiement"
                        value="Espèces au cabinet" required>
                 <span>
                     <strong>Paiement en espèces au cabinet</strong>
@@ -423,8 +389,7 @@
             </label>
 
             <label class="payment-option">
-                <input type="radio" name="Mode de paiement"
-                       value="Wero">
+                <input type="radio" name="paiement" value="Wero">
                 <span>
                     <strong>Paiement par Wero</strong>
                     <small>
@@ -459,38 +424,30 @@
         </a>
 
     </div>
-
 </main>
 
 <script>
     // Affichage du champ montant libre
-    const amountBox = document.getElementById("amountBox");
-    const amountInput = document.getElementById("amount");
+    const amountBox = document.getElementById('amountBox');
+    const amountInput = document.getElementById('amount');
+    const giftRadios = document.querySelectorAll('input[name="bon_cadeau"]');
 
-    document.querySelectorAll('input[name="Bon cadeau"]').forEach(radio => {
-        radio.addEventListener("change", () => {
+    giftRadios.forEach((radio) => {
+        radio.addEventListener('change', () => {
+            const selected = document.querySelector('input[name="bon_cadeau"]:checked');
+            const isFreeAmount = selected && selected.value === 'Montant libre';
 
-            const selected = document.querySelector('input[name="Bon cadeau"]:checked');
-            const isFreeAmount = selected && selected.value === "Montant libre";
-
-            amountBox.classList.toggle("visible", isFreeAmount);
-            amountInput.required = isFreeAmount;
+            amountBox.classList.toggle('visible', isFreeAmount);
+            amountInput.required = Boolean(isFreeAmount);
 
             if (!isFreeAmount) {
-                amountInput.value = "";
+                amountInput.value = '';
             }
         });
     });
-
-    // Préparation de l'adresse de réponse au client
-    const giftForm = document.querySelector("form");
-
-    giftForm.addEventListener("submit", function () {
-        document.getElementById("replyTo").value =
-            document.getElementById("email").value;
-    });
 </script>
 
+<!-- Script général du site : menu mobile, animations, etc. -->
 <script src="script.js"></script>
 
 </body>
