@@ -260,7 +260,6 @@
 
     <div class="logo">YODOT<span>KA</span></div>
 
-    <!-- Menu ordinateur -->
     <ul class="nav-links">
         <li><a href="index.html">Accueil</a></li>
         <li><a href="shiatsu.html">Shiatsu</a></li>
@@ -272,10 +271,8 @@
         <li><a href="articles.html">Articles</a></li>
     </ul>
 
-    <!-- Icône burger -->
     <div class="menu-toggle" id="menuToggle">☰</div>
 
-    <!-- Menu smartphone -->
     <div class="mobile-menu" id="mobileMenu">
         <a href="index.html">Accueil</a>
         <a href="shiatsu.html">Shiatsu</a>
@@ -305,20 +302,28 @@
             pour nous transmettre votre demande.
         </p>
 
+        <!-- FORMULAIRE D'ENVOI DES DEMANDES -->
         <form action="https://formsubmit.co/marikaawuhan@yahoo.fr"
-      method="POST">
+              method="POST">
 
-    <input type="hidden" name="_subject"
-           value="Nouvelle commande de bon cadeau YODOTKA">
+            <!-- Objet du mail reçu -->
+            <input type="hidden" name="_subject"
+                   value="Nouvelle commande de bon cadeau YODOTKA">
 
-    <input type="hidden" name="_template" value="table">
+            <!-- Désactivation du CAPTCHA -->
+            <input type="hidden" name="_captcha" value="false">
 
-    <input type="hidden" name="_replyto" id="replyTo">
+            <!-- Présentation du mail sous forme de tableau -->
+            <input type="hidden" name="_template" value="table">
 
-    <input type="hidden" name="_url"
-           value="https://TON-SITE.fr/bon-cadeaux.html">
+            <!-- Adresse utilisée pour répondre au client -->
+            <input type="hidden" name="_replyto" id="replyTo">
 
-    <h2>1. Choisissez votre bon cadeau</h2>
+            <!-- Champ anti-spam invisible -->
+            <input type="text" name="_honey"
+                   style="display:none">
+
+            <h2>1. Choisissez votre bon cadeau</h2>
 
             <label class="service-option">
                 <input type="radio" name="Bon cadeau"
@@ -376,7 +381,7 @@
             <div class="gift-field">
                 <label for="email">Votre adresse e-mail *</label>
                 <input type="email" id="email"
-                       name="Email du client" required>
+                       name="email" required>
             </div>
 
             <div class="gift-field">
@@ -464,6 +469,7 @@
 
     document.querySelectorAll('input[name="Bon cadeau"]').forEach(radio => {
         radio.addEventListener("change", () => {
+
             const selected = document.querySelector('input[name="Bon cadeau"]:checked');
             const isFreeAmount = selected && selected.value === "Montant libre";
 
@@ -474,6 +480,14 @@
                 amountInput.value = "";
             }
         });
+    });
+
+    // Préparation de l'adresse de réponse au client
+    const giftForm = document.querySelector("form");
+
+    giftForm.addEventListener("submit", function () {
+        document.getElementById("replyTo").value =
+            document.getElementById("email").value;
     });
 </script>
 
