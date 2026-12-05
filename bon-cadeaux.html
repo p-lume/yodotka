@@ -1,34 +1,25 @@
 
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Commander un bon cadeau | YODOTKA</title>
+    <title>Bon cadeau | YODOTKA</title>
+
+    <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
     <style>
-        :root {
-            --beige: #f7f2eb;
-            --gold: #d4a86a;
-            --terracotta: #d97a4f;
-            --dark: #3a2f2a;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            padding: 45px 20px;
-            background: var(--beige);
-            color: var(--dark);
+        .gift-page {
+            background: #f7f2eb;
+            color: #3a2f2a;
             font-family: 'Inter', sans-serif;
-            font-weight: 300;
+            padding: 55px 20px;
+            min-height: 80vh;
         }
 
         .order-container {
@@ -41,24 +32,24 @@
             box-shadow: 0 10px 40px rgba(0,0,0,.07);
         }
 
-        .brand {
+        .gift-brand {
             text-align: center;
-            color: var(--terracotta);
+            color: #d97a4f;
             letter-spacing: 4px;
             font-size: 1rem;
             margin-bottom: 12px;
         }
 
-        h1 {
+        .order-container h1 {
             font-family: 'Playfair Display', serif;
             font-size: 2.5rem;
             font-weight: 500;
             text-align: center;
-            color: var(--terracotta);
+            color: #d97a4f;
             margin: 0 0 15px;
         }
 
-        .intro {
+        .gift-intro {
             text-align: center;
             line-height: 1.8;
             max-width: 560px;
@@ -69,13 +60,13 @@
         .gold-line {
             width: 65px;
             height: 2px;
-            background: var(--gold);
+            background: #d4a86a;
             margin: 22px auto 30px;
         }
 
-        h2 {
+        .order-container h2 {
             font-family: 'Playfair Display', serif;
-            color: var(--terracotta);
+            color: #d97a4f;
             font-weight: 500;
             font-size: 1.45rem;
             margin: 32px 0 18px;
@@ -94,17 +85,17 @@
         }
 
         .service-option:hover {
-            border-color: var(--gold);
+            border-color: #d4a86a;
             background: #fcfaf7;
         }
 
         .service-option:has(input:checked) {
-            border-color: var(--terracotta);
+            border-color: #d97a4f;
             background: #fbf5ef;
         }
 
         .service-option input {
-            accent-color: var(--terracotta);
+            accent-color: #d97a4f;
             width: 17px;
             height: 17px;
             flex-shrink: 0;
@@ -117,45 +108,41 @@
 
         .service-price {
             font-weight: 500;
-            color: var(--terracotta);
+            color: #d97a4f;
             white-space: nowrap;
         }
 
-        .field {
+        .gift-field {
             margin-bottom: 18px;
         }
 
-        label.field-label {
+        .gift-field label {
             display: block;
             margin-bottom: 8px;
             font-size: .88rem;
             font-weight: 500;
         }
 
-        input[type="text"],
-        input[type="email"],
-        input[type="tel"],
-        input[type="number"],
-        textarea,
-        select {
+        .gift-field input,
+        .gift-field textarea {
             width: 100%;
             padding: 13px 14px;
             border: 1px solid #ded5ca;
             border-radius: 7px;
             background: #fff;
-            color: var(--dark);
+            color: #3a2f2a;
             font: inherit;
             font-size: .92rem;
+            box-sizing: border-box;
         }
 
-        input:focus,
-        textarea:focus,
-        select:focus {
+        .gift-field input:focus,
+        .gift-field textarea:focus {
             outline: none;
-            border-color: var(--gold);
+            border-color: #d4a86a;
         }
 
-        textarea {
+        .gift-field textarea {
             min-height: 95px;
             resize: vertical;
         }
@@ -185,7 +172,7 @@
 
         .payment-option input {
             margin-top: 4px;
-            accent-color: var(--terracotta);
+            accent-color: #d97a4f;
         }
 
         .payment-option strong {
@@ -199,11 +186,11 @@
             color: #76675d;
         }
 
-        .notice {
+        .gift-notice {
             margin-top: 20px;
             padding: 17px;
             background: #fbf5ef;
-            border-left: 3px solid var(--gold);
+            border-left: 3px solid #d4a86a;
             font-size: .88rem;
             line-height: 1.7;
         }
@@ -214,7 +201,7 @@
             padding: 16px;
             border: none;
             border-radius: 8px;
-            background: var(--terracotta);
+            background: #d97a4f;
             color: white;
             font: inherit;
             font-weight: 500;
@@ -236,6 +223,10 @@
             font-size: .85rem;
         }
 
+        .back-link:hover {
+            color: #d97a4f;
+        }
+
         .required-note {
             font-size: .8rem;
             color: #8b7b70;
@@ -243,15 +234,15 @@
         }
 
         @media (max-width: 600px) {
-            body {
-                padding: 15px 10px;
+            .gift-page {
+                padding: 25px 10px;
             }
 
             .order-container {
                 padding: 28px 20px;
             }
 
-            h1 {
+            .order-container h1 {
                 font-size: 2rem;
             }
 
@@ -264,197 +255,227 @@
 
 <body>
 
-<div class="order-container">
+<!-- NAVIGATION -->
+<nav class="navbar">
 
-    <div class="brand">YODOTKA</div>
+    <div class="logo">YODOT<span>KA</span></div>
 
-    <h1>Offrir un moment pour soi</h1>
+    <!-- Menu ordinateur -->
+    <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="shiatsu.html">Shiatsu</a></li>
+        <li><a href="kobido.html">Kobido</a></li>
+        <li><a href="yoga.html">Yoga</a></li>
+        <li><a href="rdv.html">Prendre RDV</a></li>
+        <li><a href="bon-cadeaux.html" class="active">Bon cadeau</a></li>
+        <li><a href="aboutme.html">À propos</a></li>
+        <li><a href="articles.html">Articles</a></li>
+    </ul>
 
-    <div class="gold-line"></div>
+    <!-- Icône burger -->
+    <div class="menu-toggle" id="menuToggle">☰</div>
 
-    <p class="intro">
-        Offrez une parenthèse de bien-être à ceux que vous aimez.
-        Choisissez votre bon cadeau et complétez le formulaire
-        pour nous transmettre votre demande.
-    </p>
+    <!-- Menu smartphone -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Accueil</a>
+        <a href="shiatsu.html">Shiatsu</a>
+        <a href="kobido.html">Kobido</a>
+        <a href="yoga.html">Yoga</a>
+        <a href="rdv.html">Prendre RDV</a>
+        <a href="bon-cadeaux.html">Bon cadeau</a>
+        <a href="aboutme.html">À propos</a>
+        <a href="articles.html">Articles</a>
+    </div>
 
-    <form action="https://formsubmit.co/marikaawuhan@yahoo.fr"
-          method="POST">
+</nav>
 
-        <input type="hidden" name="_subject"
-               value="Nouvelle commande de bon cadeau YODOTKA">
+<main class="gift-page">
 
-        <input type="hidden" name="_captcha" value="true">
+    <div class="order-container">
 
-        <input type="hidden" name="_template" value="table">
+        <div class="gift-brand">YODOTKA</div>
 
-        <h2>1. Choisissez votre bon cadeau</h2>
+        <h1>Offrir un moment pour soi</h1>
 
-        <label class="service-option">
-            <input type="radio" name="Bon cadeau"
-                   value="Montant libre" required>
-            <span class="service-name">Montant libre</span>
-            <span class="service-price">À définir</span>
-        </label>
+        <div class="gold-line"></div>
 
-        <div class="amount-box" id="amountBox">
-            <div class="field">
-                <label class="field-label" for="amount">
-                    Montant souhaité (€)
-                </label>
-                <input type="number" id="amount"
-                       name="Montant souhaité"
-                       min="1" step="1"
-                       placeholder="Ex. : 60">
-            </div>
-        </div>
-
-        <label class="service-option">
-            <input type="radio" name="Bon cadeau"
-                   value="Kobido 30 minutes - 50 €">
-            <span class="service-name">Kobido · 30 minutes</span>
-            <span class="service-price">50 €</span>
-        </label>
-
-        <label class="service-option">
-            <input type="radio" name="Bon cadeau"
-                   value="Kobido 60 minutes - 70 €">
-            <span class="service-name">Kobido · 60 minutes</span>
-            <span class="service-price">70 €</span>
-        </label>
-
-        <label class="service-option">
-            <input type="radio" name="Bon cadeau"
-                   value="Shiatsu 75 minutes - 80 €">
-            <span class="service-name">Shiatsu · 75 minutes</span>
-            <span class="service-price">80 €</span>
-        </label>
-
-        <label class="service-option">
-            <input type="radio" name="Bon cadeau"
-                   value="Cours de yoga privé - 50 €">
-            <span class="service-name">Cours de yoga privé</span>
-            <span class="service-price">50 €</span>
-        </label>
-
-        <h2>2. Vos coordonnées</h2>
-
-        <div class="field">
-            <label class="field-label" for="name">
-                Votre nom et prénom *
-            </label>
-            <input type="text" id="name"
-                   name="Nom du client" required>
-        </div>
-
-        <div class="field">
-            <label class="field-label" for="email">
-                Votre adresse e-mail *
-            </label>
-            <input type="email" id="email"
-                   name="Email du client" required>
-        </div>
-
-        <div class="field">
-            <label class="field-label" for="phone">
-                Votre téléphone
-            </label>
-            <input type="tel" id="phone"
-                   name="Téléphone">
-        </div>
-
-        <h2>3. Pour qui est le bon cadeau ?</h2>
-
-        <div class="field">
-            <label class="field-label" for="recipient">
-                Nom du bénéficiaire
-            </label>
-            <input type="text" id="recipient"
-                   name="Nom du bénéficiaire"
-                   placeholder="Personne à qui vous offrez le bon">
-        </div>
-
-        <div class="field">
-            <label class="field-label" for="message">
-                Un message personnalisé (facultatif)
-            </label>
-            <textarea id="message" name="Message personnalisé"
-                      placeholder="Quelques mots à inscrire sur le bon cadeau..."></textarea>
-        </div>
-
-        <h2>4. Comment souhaitez-vous régler ?</h2>
-
-        <label class="payment-option">
-            <input type="radio" name="Mode de paiement"
-                   value="Espèces au cabinet" required>
-            <span>
-                <strong>Paiement en espèces au cabinet</strong>
-                <small>
-                    Vous pourrez venir régler et récupérer
-                    votre bon cadeau directement au cabinet.
-                </small>
-            </span>
-        </label>
-
-        <label class="payment-option">
-            <input type="radio" name="Mode de paiement"
-                   value="Wero">
-            <span>
-                <strong>Paiement par Wero</strong>
-                <small>
-                    Nous vous communiquerons les informations
-                    nécessaires au règlement après réception
-                    de votre demande. Le bon cadeau vous sera
-                    envoyé par e-mail après réception du paiement.
-                </small>
-            </span>
-        </label>
-
-        <div class="notice">
-            <strong>Comment ça marche ?</strong><br>
-            Après réception de votre demande, nous vous
-            confirmerons les modalités de règlement.
-            Le bon cadeau sera préparé puis remis au cabinet
-            ou envoyé par e-mail après réception du paiement.
-            <br><br>
-            Les bons cadeaux sont valables jusqu'à fin 2027.
-        </div>
-
-        <p class="required-note">
-            * Champs obligatoires
+        <p class="gift-intro">
+            Offrez une parenthèse de bien-être à ceux que vous aimez.
+            Choisissez votre bon cadeau et complétez le formulaire
+            pour nous transmettre votre demande.
         </p>
 
-        <button type="submit" class="submit-button">
-            Envoyer ma demande de bon cadeau
-        </button>
+        <form action="https://formsubmit.co/marikaawuhan@yahoo.fr"
+              method="POST">
 
-    </form>
+            <input type="hidden" name="_subject"
+                   value="Nouvelle commande de bon cadeau YODOTKA">
 
-    <a href="index.html" class="back-link">
-        Retour au site YODOTKA
-    </a>
+            <input type="hidden" name="_captcha" value="true">
 
-</div>
+            <input type="hidden" name="_template" value="table">
+
+            <h2>1. Choisissez votre bon cadeau</h2>
+
+            <label class="service-option">
+                <input type="radio" name="Bon cadeau"
+                       value="Montant libre" required>
+                <span class="service-name">Montant libre</span>
+                <span class="service-price">À définir</span>
+            </label>
+
+            <div class="amount-box" id="amountBox">
+                <div class="gift-field">
+                    <label for="amount">Montant souhaité (€)</label>
+                    <input type="number" id="amount"
+                           name="Montant souhaité"
+                           min="1" step="1"
+                           placeholder="Ex. : 60">
+                </div>
+            </div>
+
+            <label class="service-option">
+                <input type="radio" name="Bon cadeau"
+                       value="Kobido 30 minutes - 50 €">
+                <span class="service-name">Kobido · 30 minutes</span>
+                <span class="service-price">50 €</span>
+            </label>
+
+            <label class="service-option">
+                <input type="radio" name="Bon cadeau"
+                       value="Kobido 60 minutes - 70 €">
+                <span class="service-name">Kobido · 60 minutes</span>
+                <span class="service-price">70 €</span>
+            </label>
+
+            <label class="service-option">
+                <input type="radio" name="Bon cadeau"
+                       value="Shiatsu 75 minutes - 80 €">
+                <span class="service-name">Shiatsu · 75 minutes</span>
+                <span class="service-price">80 €</span>
+            </label>
+
+            <label class="service-option">
+                <input type="radio" name="Bon cadeau"
+                       value="Cours de yoga privé - 50 €">
+                <span class="service-name">Cours de yoga privé</span>
+                <span class="service-price">50 €</span>
+            </label>
+
+            <h2>2. Vos coordonnées</h2>
+
+            <div class="gift-field">
+                <label for="name">Votre nom et prénom *</label>
+                <input type="text" id="name"
+                       name="Nom du client" required>
+            </div>
+
+            <div class="gift-field">
+                <label for="email">Votre adresse e-mail *</label>
+                <input type="email" id="email"
+                       name="Email du client" required>
+            </div>
+
+            <div class="gift-field">
+                <label for="phone">Votre téléphone</label>
+                <input type="tel" id="phone"
+                       name="Téléphone">
+            </div>
+
+            <h2>3. Pour qui est le bon cadeau ?</h2>
+
+            <div class="gift-field">
+                <label for="recipient">Nom du bénéficiaire</label>
+                <input type="text" id="recipient"
+                       name="Nom du bénéficiaire"
+                       placeholder="Personne à qui vous offrez le bon">
+            </div>
+
+            <div class="gift-field">
+                <label for="message">
+                    Un message personnalisé (facultatif)
+                </label>
+                <textarea id="message"
+                          name="Message personnalisé"
+                          placeholder="Quelques mots à inscrire sur le bon cadeau..."></textarea>
+            </div>
+
+            <h2>4. Comment souhaitez-vous régler ?</h2>
+
+            <label class="payment-option">
+                <input type="radio" name="Mode de paiement"
+                       value="Espèces au cabinet" required>
+                <span>
+                    <strong>Paiement en espèces au cabinet</strong>
+                    <small>
+                        Vous pourrez venir régler et récupérer
+                        votre bon cadeau directement au cabinet.
+                    </small>
+                </span>
+            </label>
+
+            <label class="payment-option">
+                <input type="radio" name="Mode de paiement"
+                       value="Wero">
+                <span>
+                    <strong>Paiement par Wero</strong>
+                    <small>
+                        Nous vous communiquerons les informations
+                        nécessaires au règlement après réception
+                        de votre demande. Le bon cadeau vous sera
+                        envoyé par e-mail après réception du paiement.
+                    </small>
+                </span>
+            </label>
+
+            <div class="gift-notice">
+                <strong>Comment ça marche ?</strong><br>
+                Après réception de votre demande, nous vous
+                confirmerons les modalités de règlement.
+                Le bon cadeau sera préparé puis remis au cabinet
+                ou envoyé par e-mail après réception du paiement.
+                <br><br>
+                Les bons cadeaux sont valables jusqu'à fin 2027.
+            </div>
+
+            <p class="required-note">* Champs obligatoires</p>
+
+            <button type="submit" class="submit-button">
+                Envoyer ma demande de bon cadeau
+            </button>
+
+        </form>
+
+        <a href="index.html" class="back-link">
+            Retour au site YODOTKA
+        </a>
+
+    </div>
+
+</main>
 
 <script>
+    // Affichage du champ montant libre
     const amountBox = document.getElementById("amountBox");
     const amountInput = document.getElementById("amount");
 
     document.querySelectorAll('input[name="Bon cadeau"]').forEach(radio => {
         radio.addEventListener("change", () => {
-            const isFreeAmount = radio.value === "Montant libre";
+            const selected = document.querySelector('input[name="Bon cadeau"]:checked');
+            const isFreeAmount = selected && selected.value === "Montant libre";
 
-            if (isFreeAmount) {
-                amountBox.classList.add("visible");
-                amountInput.required = true;
-            } else {
-                amountBox.classList.remove("visible");
-                amountInput.required = false;
+            amountBox.classList.toggle("visible", isFreeAmount);
+            amountInput.required = isFreeAmount;
+
+            if (!isFreeAmount) {
                 amountInput.value = "";
             }
         });
     });
 </script>
 
+<script src="script.js"></script>
+
 </body>
 </html>
+
