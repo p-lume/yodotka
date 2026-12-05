@@ -284,4 +284,37 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+// POP-UP BONS CADEAUX DE NOËL
 
+document.addEventListener("DOMContentLoaded", function () {
+
+    const popup = document.getElementById("giftPopup");
+    const closeButton = document.getElementById("closeGiftPopup");
+
+    if (!popup || !closeButton) return;
+
+    // Afficher le pop-up après le chargement
+    setTimeout(function () {
+        popup.classList.add("active");
+    }, 800);
+
+    // Fermer avec la croix
+    closeButton.addEventListener("click", function () {
+        popup.classList.remove("active");
+    });
+
+    // Fermer en cliquant sur le fond sombre
+    popup.addEventListener("click", function (event) {
+        if (event.target === popup) {
+            popup.classList.remove("active");
+        }
+    });
+
+    // Fermer avec la touche Echap
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            popup.classList.remove("active");
+        }
+    });
+
+});
