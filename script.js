@@ -259,17 +259,12 @@ document.addEventListener("DOMContentLoaded", () => {
        
          
                    
-   
          
                     
-
-               
+             
        
 
-        "Dimanche 06 décembre à 10h",
-        "Dimanche 06 décembre à 14h",
-        "Dimanche 06 décembre à 17h",
-
+       
        
         "Lundi 07 décembre à 10h",
         "Lundi 07 décembre à 14h",
@@ -284,29 +279,42 @@ document.addEventListener("DOMContentLoaded", () => {
         "Dimanche 13 décembre à 10h",
         "Dimanche 13 décembre à 14h",
         "Dimanche 13 décembre à 17h",
+        "Dimanche 13 décembre à 19h",    
+      
 
        
         "Lundi 14 décembre à 12h",
-        "Lundi 14 décembre à 14h",
-        "Lundi 14 décembre à 17h",
+       
         "Lundi 14 décembre à 19h",
 
-       
-        "Mardi 15 décembre à 10h",
-        "Mardi 15 décembre à 14h",
-        "Mardi 15 décembre à 17h",
-        "Mardi 15 décembre à 19h",
-
-
-       
+              
         "Samedi 19 décembre à 10h",
-        "Samedi 19 décembre à 14h",
+        "Samedi 19 décembre à 15h",
         "Samedi 19 décembre à 17h",
 
         "Dimanche 20 décembre à 10h",
-        "Dimanche 20 décembre à 14h",
+        "Dimanche 20 décembre à 15h",
         "Dimanche 20 décembre à 17h",
+        "Dimanche 20 décembre à 19h",
+
+
        
+        "Dimanche 03 janvier à 10h",
+        "Dimanche 03 janvier à 15h",
+        "Dimanche 03 janvier à 17h",
+        "Dimanche 03 janvier à 19h",
+
+       
+        "Lundi 04 janvier à 10h",
+        "Lundi 04 janvier à 15h",
+        "Lundi 04 janvier à 17h",
+        "Lundi 04 janvier à 19h",
+
+       
+        "Samedi 09 janvier à 10h",
+        "Samedi 09 janvier à 15h",
+        "Samedi 09 janvier à 17h",
+        "Samedi 09 janvier à 19h",
 
     ];
 
