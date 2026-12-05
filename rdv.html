@@ -1,15 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
     <meta charset="UTF-8">
     <title>Prendre rendez-vous – YODOTKA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="stylesheet" href="style.css">
 
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 
 <body>
@@ -46,6 +46,7 @@
 
 </nav>
 
+
 <!-- HERO -->
 
 <header class="hero">
@@ -62,6 +63,7 @@
 
 </header>
 
+
 <!-- SECTION RÉSERVATION -->
 
 <section class="resa">
@@ -76,232 +78,93 @@
 
         <p>
             Choisissez votre soin pour accéder directement
-            à la réservation.
+            à la réservation en ligne.
         </p>
 
     </div>
+
 
     <!-- CHOIX DU SOIN -->
 
     <div class="service-grid" id="serviceGrid">
 
+        <!-- KOBIDO EXPRESS -->
+
         <div
             class="service-card"
             data-value="kobido_30"
             tabindex="0"
+            role="link"
+            aria-label="Réserver le Kobido express 30 minutes"
         >
+
             <span class="service-number">01</span>
+
             <h3>Kobido express</h3>
+
             <p>30 min <span>—</span> 50 €</p>
+
         </div>
+
+
+        <!-- KOBIDO -->
 
         <div
             class="service-card"
             data-value="kobido_60"
             tabindex="0"
+            role="link"
+            aria-label="Réserver le Kobido 60 minutes"
         >
+
             <span class="service-number">02</span>
+
             <h3>Kobido</h3>
+
             <p>60 min <span>—</span> 70 €</p>
+
         </div>
+
+
+        <!-- SHIATSU -->
 
         <div
             class="service-card"
             data-value="shiatsu_75"
             tabindex="0"
+            role="link"
+            aria-label="Réserver le Shiatsu 75 minutes"
         >
+
             <span class="service-number">03</span>
+
             <h3>Shiatsu</h3>
+
             <p>75 min <span>—</span> 80 €</p>
+
         </div>
+
+
+        <!-- YOGA -->
 
         <div
             class="service-card"
             data-value="yoga_60"
             tabindex="0"
+            role="link"
+            aria-label="Réserver un cours de Yoga"
         >
+
             <span class="service-number">04</span>
+
             <h3>Yoga</h3>
+
             <p>Sur demande</p>
+
         </div>
 
     </div>
 
-    <!-- FORMULAIRE -->
-
-    <div
-        class="booking-form-wrapper"
-        id="bookingFormWrapper"
-    >
-
-        <div class="form-heading">
-
-            <span class="booking-eyebrow">
-                VOTRE RÉSERVATION
-            </span>
-
-            <h2>
-                Choisissez votre moment
-            </h2>
-
-            <p class="form-selected">
-                Votre sélection :
-                <strong id="selectedService">—</strong>
-            </p>
-
-        </div>
-
-        <!-- FORMULAIRE FORMSUBMIT -->
-
-        <form
-            id="rdvForm"
-            action="https://formsubmit.co/e8beb611dfc227ee5c1436d852224d18"
-            method="POST"
-            accept-charset="UTF-8"
-        >
-
-            <!-- CONFIGURATION FORMSUBMIT -->
-
-            <input
-                type="hidden"
-                name="_subject"
-                value="Nouvelle réservation YODOTKA"
-            >
-
-            <!-- CAPTCHA ACTIF PAR DÉFAUT -->
-
-            <input
-                type="hidden"
-                name="_template"
-                value="table"
-            >
-
-            <!-- PROTECTION ANTI-SPAM -->
-
-            <input
-                type="text"
-                name="_honey"
-                tabindex="-1"
-                autocomplete="off"
-                aria-hidden="true"
-                style="position:absolute;left:-9999px;width:1px;height:1px;"
-            >
-
-            <!-- PAGE APRÈS ENVOI -->
-
-            <input
-                type="hidden"
-                name="_next"
-                value="https://yodotka.fr/merci.html"
-            >
-
-            <!-- EMAIL AUTOMATIQUE AU CLIENT -->
-
-        <input
-    type="hidden"
-    name="_autoresponse"
-    value="Bonjour,&#10;&#10;Merci beaucoup pour votre réservation auprès de YODOTKA.&#10;&#10;Votre demande a bien été enregistrée. Nous vous contacterons personnellement sous 24 heures afin de confirmer votre rendez-vous.&#10;&#10;Nous avons hâte de vous accueillir pour ce moment de détente et de bien-être.&#10;&#10;À très bientôt,&#10;&#10;Marika&#10;YODOTKA&#10;35 rue Guy le Rouge&#10;78730 Rochefort-en-Yvelines&#10;06 51 47 17 50&#10;https://yodotka.fr"
->
-
-            <!-- SOIN SÉLECTIONNÉ -->
-
-            <input
-                type="hidden"
-                name="Prestation sélectionnée"
-                id="service"
-            >
-
-            <!-- NOM -->
-
-            <div class="form-field">
-
-                <label for="nom">Nom</label>
-
-                <input
-                    type="text"
-                    id="nom"
-                    name="Nom"
-                    placeholder="Votre nom"
-                    autocomplete="family-name"
-                    required
-                >
-
-            </div>
-
-            <!-- PRÉNOM -->
-
-            <div class="form-field">
-
-                <label for="prenom">Prénom</label>
-
-                <input
-                    type="text"
-                    id="prenom"
-                    name="Prénom"
-                    placeholder="Votre prénom"
-                    autocomplete="given-name"
-                    required
-                >
-
-            </div>
-
-            <!-- EMAIL -->
-
-            <div class="form-field">
-
-                <label for="email">
-                    Adresse email
-                </label>
-
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="votre@email.com"
-                    autocomplete="email"
-                    required
-                >
-
-            </div>
-
-            <!-- DATE -->
-
-            <div class="form-field">
-
-                <label for="date">
-                    Votre créneau
-                </label>
-
-                <select
-                    id="date"
-                    name="Date choisie"
-                    required
-                >
-
-                    <option value="">
-                        Choisir une date et une heure
-                    </option>
-
-                </select>
-
-            </div>
-
-            <!-- BOUTON -->
-
-            <button
-                type="submit"
-                class="btn btn-book"
-            >
-
-                Confirmer ma demande
-
-                <span>→</span>
-
-            </button>
-
-        </form>
-
-    </div>
 
     <!-- INFORMATIONS -->
 
@@ -325,6 +188,7 @@
 
     </p>
 
+
     <!-- RÉSERVATION PAR SMS -->
 
     <div class="sms-rdv">
@@ -340,21 +204,18 @@
             📱 Prendre RDV par SMS
         </a>
 
-        <span>
-            06 51 47 17 50
-        </span>
+        <span>06 51 47 17 50</span>
 
     </div>
 
 </section>
+
 
 <!-- FOOTER -->
 
 <footer class="footer">
 
     <div class="footer-container">
-
-        <!-- COLONNE 1 -->
 
         <div class="footer-col">
 
@@ -367,26 +228,22 @@
 
         </div>
 
-        <!-- COLONNE 2 -->
 
         <div class="footer-col">
 
             <h4>Navigation</h4>
 
             <ul>
-
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="shiatsu.html">Shiatsu</a></li>
                 <li><a href="kobido.html">Kobido</a></li>
                 <li><a href="yoga.html">Yoga</a></li>
                 <li><a href="aboutme.html">À propos</a></li>
                 <li><a href="rdv.html">Prendre RDV</a></li>
-
             </ul>
 
         </div>
 
-        <!-- COLONNE 3 -->
 
         <div class="footer-col">
 
@@ -408,6 +265,7 @@
         </div>
 
     </div>
+
 
     <!-- COPYRIGHT -->
 
@@ -433,9 +291,54 @@
 
 </footer>
 
+
 <!-- JAVASCRIPT -->
 
 <script src="script.js"></script>
 
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const bookingLinks = {
+        kobido_30: "https://cal.com/yodotka/kobido-30-min",
+        kobido_60: "https://cal.com/yodotka/60min",
+        shiatsu_75: "https://cal.com/yodotka/shiatsu-75"
+    };
+
+    document.querySelectorAll(".service-card").forEach(function (card) {
+
+        function openBooking() {
+
+            const service = card.dataset.value;
+
+            if (bookingLinks[service]) {
+                window.location.href = bookingLinks[service];
+            }
+
+            if (service === "yoga_60") {
+                window.location.href = "sms:+33651471750";
+            }
+
+        }
+
+        card.addEventListener("click", openBooking);
+
+        card.addEventListener("keydown", function (event) {
+
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                openBooking();
+            }
+
+        });
+
+    });
+
+});
+
+</script>
+
 </body>
 </html>
+
