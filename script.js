@@ -1,4 +1,5 @@
 
+
 /* =========================================================
    YODOTKA — SCRIPT COMPLET
 ========================================================= */
@@ -257,7 +258,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 /* =========================================================
-   7. POP-UP BONS CADEAUX
+   7. POP-UP BONS CADEAUX DE NOËL
 ========================================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -267,54 +268,35 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!popup || !closeButton) return;
 
+    // Afficher le pop-up après 800 ms
     setTimeout(() => {
-        popup.style.display = "flex";
-    }, 1000);
-
-    closeButton.addEventListener("click", () => {
-        popup.style.display = "none";
-    });
-
-    popup.addEventListener("click", event => {
-
-        if (event.target === popup) {
-            popup.style.display = "none";
-        }
-
-    });
-
-});
-// POP-UP BONS CADEAUX DE NOËL
-
-document.addEventListener("DOMContentLoaded", function () {
-
-    const popup = document.getElementById("giftPopup");
-    const closeButton = document.getElementById("closeGiftPopup");
-
-    if (!popup || !closeButton) return;
-
-    // Afficher le pop-up après le chargement
-    setTimeout(function () {
         popup.classList.add("active");
     }, 800);
 
-    // Fermer avec la croix
-    closeButton.addEventListener("click", function () {
+    // Fonction de fermeture
+    function closePopup() {
         popup.classList.remove("active");
-    });
+    }
+
+    // Fermer avec la croix
+    closeButton.addEventListener("click", closePopup);
 
     // Fermer en cliquant sur le fond sombre
-    popup.addEventListener("click", function (event) {
+    popup.addEventListener("click", event => {
+
         if (event.target === popup) {
-            popup.classList.remove("active");
+            closePopup();
         }
+
     });
 
-    // Fermer avec la touche Echap
-    document.addEventListener("keydown", function (event) {
+    // Fermer avec la touche Échap
+    document.addEventListener("keydown", event => {
+
         if (event.key === "Escape") {
-            popup.classList.remove("active");
+            closePopup();
         }
+
     });
 
 });
